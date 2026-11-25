@@ -1,0 +1,3 @@
+# edgecrate
+
+Static asset delivery.
